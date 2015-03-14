@@ -10,7 +10,6 @@
 * Uses [GWT HighCharts](http://www.moxiegroup.com/moxieapps/gwt-highcharts/) for charting.
 
 Preview :
-![Screenshot](https://sites.google.com/site/laurentizac/home/sample.png)
-
+![](https://sites.google.com/site/laurentizac/home/sample.png)
 You can test it on [dynatracewebreporter.appspot.com](http://dynatracewebreporter.appspot.com/)
 
